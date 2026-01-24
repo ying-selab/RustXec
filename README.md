@@ -2,7 +2,7 @@
 
 This work presents RustXec, a comprehensive reproducible dataset for Rust vulnerabilities. RustXec includes 102 vulnerabilities from RustSec spanning 2021-2025, which covers eight vulnerability categories. For each vulnerability, we provide verified PoVs to demonstrate the vulnerability as described in the vulnerability report and provide a containerized execution environment, enabling developers to easily reproduce vulnerabilities without complex environment setup. 
 
-RustXec is available at Zenodo: https://zenodo.org/records/17508733?preview=1&token=eyJhbGciOiJIUzUxMiJ9.eyJpZCI6Ijc5YjlhOGQ4LTZmZjctNGU3My1iNzJlLTM1NDc3Nzc2NmJiYyIsImRhdGEiOnt9LCJyYW5kb20iOiIzN2I4NmY3ZmI1NWY2MTZjZThhNGMxMjBhOTFkNDFlNSJ9.cgJXpQrp2bcUT4TPCm60evXU8iUDUsAIAmfqvZvo0Kjym9KA0pBRlOwRNOHj0jbMQE_pY_oRZaXqM0cRTo7IOg
+RustXec is available at Zenodo: https://zenodo.org/records/17508733
 
 ## Dataset Overview
 
