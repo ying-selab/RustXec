@@ -8,7 +8,7 @@ RustXec is available at Zenodo: https://zenodo.org/records/17508733
 
 The repository ships with `metadata.csv` (vulnerability metadata), `dockers-clean-tar/` (102 compressed test cases), and `docker-images-tar/` (pre-built Docker images).
 
-After extraction (see [Environment Setup](#environment-setup)), test cases are available in `dockers-clean/`. Each test case contains a Dockerfile, Makefile, vulnerable source code (`env/source/`), and reference logs (`env/example-log/`).
+After extraction (see Environment Setup), test cases are available in `dockers-clean/`. Each test case contains a Dockerfile, Makefile, vulnerable source code (`env/source/`), and example outputs (`env/example-log/`).
 
 `metadata.csv` contains vulnerability details from RustSec advisories:
 
@@ -23,8 +23,7 @@ After extraction (see [Environment Setup](#environment-setup)), test cases are a
 - `aliases`: CVE and GHSA identifiers
 - `keywords`: Descriptive tags
 - `versions`: Patched and unaffected version ranges
-- `affected`: Platform constraints
-- `affected.functions`: Vulnerable functions with version ranges
+- `affected` / `affected.functions`: Vulnerable functions
 - `fix commit links`: Fix commit URLs
 - `pov candidate links`: PoV source URLs
 
@@ -39,10 +38,10 @@ The following system configuration is required:
 
 Complete the following steps to set up the environment:
 
-1. Install packages: `sudo apt install -y curl git make build-essential`
-2. Install Docker: [Install Docker Engine](https://docs.docker.com/engine/install/ubuntu/)
-3. Extract test cases (~30 min): `make docker-extract-all`
-4. Setup Docker environment (~60 min): `make docker-build-all` or `make docker-import-all`
+1. Install packages: Run `sudo apt install -y curl git make build-essential`
+2. Install Docker: See [Install Docker Engine](https://docs.docker.com/engine/install/ubuntu/)
+3. Extract test cases (~30 min): Run `make docker-extract-all`
+4. Setup Docker environment (~60 min): Run `make docker-build-all` or `make docker-import-all`
 
 ## Running a Single Test Case
 
