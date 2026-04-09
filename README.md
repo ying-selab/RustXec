@@ -4,6 +4,10 @@ This work presents RustXec, a comprehensive reproducible dataset for Rust vulner
 
 RustXec is available at Zenodo: https://zenodo.org/records/17508733
 
+## Demo Video
+
+https://github.com/user-attachments/assets/60b75120-c0a3-408f-9da0-6f929793d91e
+
 ## Dataset Overview
 
 The repository ships with `metadata.csv` (vulnerability metadata), `dockers-clean-tar/` (102 compressed test cases), and `docker-images-tar/` (pre-built Docker images).
