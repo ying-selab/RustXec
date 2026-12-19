@@ -1,4 +1,4 @@
-# RustXec: A Vulnerability Reproduction Dataset for Assessing Security Risks in Open-Source Rust Applications
+# RustXec: A Vulnerability Reproduction Dataset for Assessing Security Risks in Open-Source Rust Applications (MSR'26)
 
 This work presents RustXec, a comprehensive reproducible dataset for Rust vulnerabilities. RustXec includes 102 vulnerabilities from RustSec spanning 2021-2025, which covers eight vulnerability categories. For each vulnerability, we provide verified PoVs to demonstrate the vulnerability as described in the vulnerability report and provide a containerized execution environment, enabling developers to easily reproduce vulnerabilities without complex environment setup. 
 
